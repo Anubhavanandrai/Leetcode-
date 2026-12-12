@@ -1,25 +1,44 @@
-
-import java.util.*;
-
 class Solution {
-    public List<List<Integer>> combine(int n, int k) {
-        List<List<Integer>> all = new ArrayList<>();
-        find(1, n, k, new ArrayList<>(), all);
-        return all;
+
+    private void Subset(int[] num,int indx, int len,int k,List<Integer> ls,List<List<Integer>> result)
+    {
+
+     if(ls.size()==k)
+     {
+        result.add(new ArrayList<>(ls));
+        return ;
+     }   
+     if(indx>=len)
+     {
+        if(ls.size()==k)
+        {
+          result.add(new ArrayList<>(ls));
+      
+        }
+          return ;
+     }
+     
+     
+     
+    ls.add(num[indx]);
+    Subset(num,indx+1,len,k,ls,result);
+    ls.remove(ls.size()-1);
+    Subset(num,indx+1,len,k,ls,result);
+
     }
 
-    private void find(int start, int n, int k, List<Integer> cur, List<List<Integer>> all) {
-        if (cur.size() == k) {
-            all.add(new ArrayList<>(cur));
-            return;
+    public List<List<Integer>> combine(int n, int k) {
+        
+        int[] nums=new int[n];
+        for(int i=0;i<n;i++)
+        {
+           nums[i]=i+1;
         }
 
-       
-        int need = k - cur.size();
-        for (int i = start; i <= n - need + 1; i++) {
-            cur.add(i);
-            find(i + 1, n, k, cur, all);
-            cur.remove(cur.size() - 1);
-        }
+      int index=0;
+      List<List<Integer>> result= new ArrayList<>();
+      List<Integer> ls= new ArrayList<>();
+      Subset(nums,index,n,k,ls,result);  
+      return result;
     }
 }
