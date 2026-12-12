@@ -1,21 +1,25 @@
 class Solution {
-    public List<List<Integer>> combinationSum(int[] nums, int goal) {
-        List<List<Integer>> all = new ArrayList<>();
-        find(nums, goal, 0, new ArrayList<>(), all);
-        return all;
-    }
-
-    private void find(int[] nums, int rem, int idx, List<Integer> cur, List<List<Integer>> all) {
-        if (rem == 0) {
-            all.add(new ArrayList<>(cur));
+    private void ValidCombination(int[] num, int indx, int len, int target, List<Integer> ls, List<List<Integer>> result) {
+        if (target == 0) {
+            result.add(new ArrayList<>(ls));
             return;
         }
-        if (rem < 0) return;
-
-        for (int k = idx; k < nums.length; k++) {
-            cur.add(nums[k]);
-            find(nums, rem - nums[k], k, cur, all);
-            cur.remove(cur.size() - 1);
+        if (indx == len || target < 0) {
+            return;
         }
+
+       
+        ls.add(num[indx]);
+        ValidCombination(num, indx, len, target - num[indx], ls, result);
+        ls.remove(ls.size() - 1);
+
+       
+        ValidCombination(num, indx + 1, len, target, ls, result);
+    }
+
+    public List<List<Integer>> combinationSum(int[] candidates, int target) {
+        List<List<Integer>> result = new ArrayList<>();
+        ValidCombination(candidates, 0, candidates.length, target, new ArrayList<>(), result);
+        return result;
     }
 }
