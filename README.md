@@ -105,6 +105,7 @@
 ## String
 |  |
 | ------- |
+| [0058-length-of-last-word](https://github.com/Anubhavanandrai/Leetcode-/tree/master/0058-length-of-last-word) |
 | [0125-valid-palindrome](https://github.com/Anubhavanandrai/Leetcode-/tree/master/0125-valid-palindrome) |
 | [0257-binary-tree-paths](https://github.com/Anubhavanandrai/Leetcode-/tree/master/0257-binary-tree-paths) |
 | [1960-check-if-the-sentence-is-pangram](https://github.com/Anubhavanandrai/Leetcode-/tree/master/1960-check-if-the-sentence-is-pangram) |
