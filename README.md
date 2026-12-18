@@ -12,6 +12,7 @@
 | [0682-baseball-game](https://github.com/Anubhavanandrai/Leetcode-/tree/master/0682-baseball-game) |
 | [1293-three-consecutive-odds](https://github.com/Anubhavanandrai/Leetcode-/tree/master/1293-three-consecutive-odds) |
 | [1791-richest-customer-wealth](https://github.com/Anubhavanandrai/Leetcode-/tree/master/1791-richest-customer-wealth) |
+| [2137-final-value-of-variable-after-performing-operations](https://github.com/Anubhavanandrai/Leetcode-/tree/master/2137-final-value-of-variable-after-performing-operations) |
 | [2844-sum-of-squares-of-special-elements](https://github.com/Anubhavanandrai/Leetcode-/tree/master/2844-sum-of-squares-of-special-elements) |
 | [3321-type-of-triangle](https://github.com/Anubhavanandrai/Leetcode-/tree/master/3321-type-of-triangle) |
 | [3515-find-if-digit-game-can-be-won](https://github.com/Anubhavanandrai/Leetcode-/tree/master/3515-find-if-digit-game-can-be-won) |
@@ -111,6 +112,7 @@
 | [0125-valid-palindrome](https://github.com/Anubhavanandrai/Leetcode-/tree/master/0125-valid-palindrome) |
 | [0257-binary-tree-paths](https://github.com/Anubhavanandrai/Leetcode-/tree/master/0257-binary-tree-paths) |
 | [1960-check-if-the-sentence-is-pangram](https://github.com/Anubhavanandrai/Leetcode-/tree/master/1960-check-if-the-sentence-is-pangram) |
+| [2137-final-value-of-variable-after-performing-operations](https://github.com/Anubhavanandrai/Leetcode-/tree/master/2137-final-value-of-variable-after-performing-operations) |
 | [3379-score-of-a-string](https://github.com/Anubhavanandrai/Leetcode-/tree/master/3379-score-of-a-string) |
 ## Backtracking
 |  |
@@ -130,6 +132,7 @@
 |  |
 | ------- |
 | [0682-baseball-game](https://github.com/Anubhavanandrai/Leetcode-/tree/master/0682-baseball-game) |
+| [2137-final-value-of-variable-after-performing-operations](https://github.com/Anubhavanandrai/Leetcode-/tree/master/2137-final-value-of-variable-after-performing-operations) |
 ## Union-Find
 |  |
 | ------- |
