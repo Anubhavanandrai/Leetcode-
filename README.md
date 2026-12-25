@@ -81,6 +81,7 @@
 | [0226-invert-binary-tree](https://github.com/Anubhavanandrai/Leetcode-/tree/master/0226-invert-binary-tree) |
 | [0257-binary-tree-paths](https://github.com/Anubhavanandrai/Leetcode-/tree/master/0257-binary-tree-paths) |
 | [0547-number-of-provinces](https://github.com/Anubhavanandrai/Leetcode-/tree/master/0547-number-of-provinces) |
+| [0744-network-delay-time](https://github.com/Anubhavanandrai/Leetcode-/tree/master/0744-network-delay-time) |
 | [0871-keys-and-rooms](https://github.com/Anubhavanandrai/Leetcode-/tree/master/0871-keys-and-rooms) |
 | [2121-find-if-path-exists-in-graph](https://github.com/Anubhavanandrai/Leetcode-/tree/master/2121-find-if-path-exists-in-graph) |
 ## Binary Tree
@@ -101,6 +102,7 @@
 | [0210-course-schedule-ii](https://github.com/Anubhavanandrai/Leetcode-/tree/master/0210-course-schedule-ii) |
 | [0226-invert-binary-tree](https://github.com/Anubhavanandrai/Leetcode-/tree/master/0226-invert-binary-tree) |
 | [0547-number-of-provinces](https://github.com/Anubhavanandrai/Leetcode-/tree/master/0547-number-of-provinces) |
+| [0744-network-delay-time](https://github.com/Anubhavanandrai/Leetcode-/tree/master/0744-network-delay-time) |
 | [0871-keys-and-rooms](https://github.com/Anubhavanandrai/Leetcode-/tree/master/0871-keys-and-rooms) |
 | [2121-find-if-path-exists-in-graph](https://github.com/Anubhavanandrai/Leetcode-/tree/master/2121-find-if-path-exists-in-graph) |
 ## Greedy
@@ -145,6 +147,7 @@
 | ------- |
 | [0210-course-schedule-ii](https://github.com/Anubhavanandrai/Leetcode-/tree/master/0210-course-schedule-ii) |
 | [0547-number-of-provinces](https://github.com/Anubhavanandrai/Leetcode-/tree/master/0547-number-of-provinces) |
+| [0744-network-delay-time](https://github.com/Anubhavanandrai/Leetcode-/tree/master/0744-network-delay-time) |
 | [0871-keys-and-rooms](https://github.com/Anubhavanandrai/Leetcode-/tree/master/0871-keys-and-rooms) |
 | [2121-find-if-path-exists-in-graph](https://github.com/Anubhavanandrai/Leetcode-/tree/master/2121-find-if-path-exists-in-graph) |
 ## Bit Manipulation
@@ -169,4 +172,16 @@
 |  |
 | ------- |
 | [0210-course-schedule-ii](https://github.com/Anubhavanandrai/Leetcode-/tree/master/0210-course-schedule-ii) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0744-network-delay-time](https://github.com/Anubhavanandrai/Leetcode-/tree/master/0744-network-delay-time) |
+## Shortest Path
+|  |
+| ------- |
+| [0744-network-delay-time](https://github.com/Anubhavanandrai/Leetcode-/tree/master/0744-network-delay-time) |
+## Dijkstra's Algorithm
+|  |
+| ------- |
+| [0744-network-delay-time](https://github.com/Anubhavanandrai/Leetcode-/tree/master/0744-network-delay-time) |
 <!---LeetCode Topics End-->
