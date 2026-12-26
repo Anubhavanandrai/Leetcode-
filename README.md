@@ -10,6 +10,7 @@
 | [0090-subsets-ii](https://github.com/Anubhavanandrai/Leetcode-/tree/master/0090-subsets-ii) |
 | [0189-rotate-array](https://github.com/Anubhavanandrai/Leetcode-/tree/master/0189-rotate-array) |
 | [0682-baseball-game](https://github.com/Anubhavanandrai/Leetcode-/tree/master/0682-baseball-game) |
+| [0881-loud-and-rich](https://github.com/Anubhavanandrai/Leetcode-/tree/master/0881-loud-and-rich) |
 | [1293-three-consecutive-odds](https://github.com/Anubhavanandrai/Leetcode-/tree/master/1293-three-consecutive-odds) |
 | [1791-richest-customer-wealth](https://github.com/Anubhavanandrai/Leetcode-/tree/master/1791-richest-customer-wealth) |
 | [2137-final-value-of-variable-after-performing-operations](https://github.com/Anubhavanandrai/Leetcode-/tree/master/2137-final-value-of-variable-after-performing-operations) |
@@ -84,6 +85,7 @@
 | [0547-number-of-provinces](https://github.com/Anubhavanandrai/Leetcode-/tree/master/0547-number-of-provinces) |
 | [0744-network-delay-time](https://github.com/Anubhavanandrai/Leetcode-/tree/master/0744-network-delay-time) |
 | [0871-keys-and-rooms](https://github.com/Anubhavanandrai/Leetcode-/tree/master/0871-keys-and-rooms) |
+| [0881-loud-and-rich](https://github.com/Anubhavanandrai/Leetcode-/tree/master/0881-loud-and-rich) |
 | [2121-find-if-path-exists-in-graph](https://github.com/Anubhavanandrai/Leetcode-/tree/master/2121-find-if-path-exists-in-graph) |
 ## Binary Tree
 |  |
@@ -152,6 +154,7 @@
 | [0547-number-of-provinces](https://github.com/Anubhavanandrai/Leetcode-/tree/master/0547-number-of-provinces) |
 | [0744-network-delay-time](https://github.com/Anubhavanandrai/Leetcode-/tree/master/0744-network-delay-time) |
 | [0871-keys-and-rooms](https://github.com/Anubhavanandrai/Leetcode-/tree/master/0871-keys-and-rooms) |
+| [0881-loud-and-rich](https://github.com/Anubhavanandrai/Leetcode-/tree/master/0881-loud-and-rich) |
 | [2121-find-if-path-exists-in-graph](https://github.com/Anubhavanandrai/Leetcode-/tree/master/2121-find-if-path-exists-in-graph) |
 ## Bit Manipulation
 |  |
@@ -176,6 +179,7 @@
 | ------- |
 | [0207-course-schedule](https://github.com/Anubhavanandrai/Leetcode-/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/Anubhavanandrai/Leetcode-/tree/master/0210-course-schedule-ii) |
+| [0881-loud-and-rich](https://github.com/Anubhavanandrai/Leetcode-/tree/master/0881-loud-and-rich) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -192,4 +196,5 @@
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/Anubhavanandrai/Leetcode-/tree/master/0207-course-schedule) |
+| [0881-loud-and-rich](https://github.com/Anubhavanandrai/Leetcode-/tree/master/0881-loud-and-rich) |
 <!---LeetCode Topics End-->
