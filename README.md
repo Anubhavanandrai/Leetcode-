@@ -77,6 +77,7 @@
 | [0104-maximum-depth-of-binary-tree](https://github.com/Anubhavanandrai/Leetcode-/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Anubhavanandrai/Leetcode-/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Anubhavanandrai/Leetcode-/tree/master/0145-binary-tree-postorder-traversal) |
+| [0207-course-schedule](https://github.com/Anubhavanandrai/Leetcode-/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/Anubhavanandrai/Leetcode-/tree/master/0210-course-schedule-ii) |
 | [0226-invert-binary-tree](https://github.com/Anubhavanandrai/Leetcode-/tree/master/0226-invert-binary-tree) |
 | [0257-binary-tree-paths](https://github.com/Anubhavanandrai/Leetcode-/tree/master/0257-binary-tree-paths) |
@@ -99,6 +100,7 @@
 | ------- |
 | [0100-same-tree](https://github.com/Anubhavanandrai/Leetcode-/tree/master/0100-same-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Anubhavanandrai/Leetcode-/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0207-course-schedule](https://github.com/Anubhavanandrai/Leetcode-/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/Anubhavanandrai/Leetcode-/tree/master/0210-course-schedule-ii) |
 | [0226-invert-binary-tree](https://github.com/Anubhavanandrai/Leetcode-/tree/master/0226-invert-binary-tree) |
 | [0547-number-of-provinces](https://github.com/Anubhavanandrai/Leetcode-/tree/master/0547-number-of-provinces) |
@@ -145,6 +147,7 @@
 ## Graph Theory
 |  |
 | ------- |
+| [0207-course-schedule](https://github.com/Anubhavanandrai/Leetcode-/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/Anubhavanandrai/Leetcode-/tree/master/0210-course-schedule-ii) |
 | [0547-number-of-provinces](https://github.com/Anubhavanandrai/Leetcode-/tree/master/0547-number-of-provinces) |
 | [0744-network-delay-time](https://github.com/Anubhavanandrai/Leetcode-/tree/master/0744-network-delay-time) |
@@ -171,6 +174,7 @@
 ## Topological Sort
 |  |
 | ------- |
+| [0207-course-schedule](https://github.com/Anubhavanandrai/Leetcode-/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/Anubhavanandrai/Leetcode-/tree/master/0210-course-schedule-ii) |
 ## Heap (Priority Queue)
 |  |
@@ -184,4 +188,8 @@
 |  |
 | ------- |
 | [0744-network-delay-time](https://github.com/Anubhavanandrai/Leetcode-/tree/master/0744-network-delay-time) |
+## Directed Acyclic Graph
+|  |
+| ------- |
+| [0207-course-schedule](https://github.com/Anubhavanandrai/Leetcode-/tree/master/0207-course-schedule) |
 <!---LeetCode Topics End-->
