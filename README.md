@@ -14,6 +14,7 @@
 | [0695-max-area-of-island](https://github.com/Anubhavanandrai/Leetcode-/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/Anubhavanandrai/Leetcode-/tree/master/0733-flood-fill) |
 | [0881-loud-and-rich](https://github.com/Anubhavanandrai/Leetcode-/tree/master/0881-loud-and-rich) |
+| [1171-shortest-path-in-binary-matrix](https://github.com/Anubhavanandrai/Leetcode-/tree/master/1171-shortest-path-in-binary-matrix) |
 | [1293-three-consecutive-odds](https://github.com/Anubhavanandrai/Leetcode-/tree/master/1293-three-consecutive-odds) |
 | [1791-richest-customer-wealth](https://github.com/Anubhavanandrai/Leetcode-/tree/master/1791-richest-customer-wealth) |
 | [2137-final-value-of-variable-after-performing-operations](https://github.com/Anubhavanandrai/Leetcode-/tree/master/2137-final-value-of-variable-after-performing-operations) |
@@ -27,6 +28,7 @@
 | [0200-number-of-islands](https://github.com/Anubhavanandrai/Leetcode-/tree/master/0200-number-of-islands) |
 | [0695-max-area-of-island](https://github.com/Anubhavanandrai/Leetcode-/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/Anubhavanandrai/Leetcode-/tree/master/0733-flood-fill) |
+| [1171-shortest-path-in-binary-matrix](https://github.com/Anubhavanandrai/Leetcode-/tree/master/1171-shortest-path-in-binary-matrix) |
 | [1791-richest-customer-wealth](https://github.com/Anubhavanandrai/Leetcode-/tree/master/1791-richest-customer-wealth) |
 ## Math
 |  |
@@ -120,6 +122,7 @@
 | [0733-flood-fill](https://github.com/Anubhavanandrai/Leetcode-/tree/master/0733-flood-fill) |
 | [0744-network-delay-time](https://github.com/Anubhavanandrai/Leetcode-/tree/master/0744-network-delay-time) |
 | [0871-keys-and-rooms](https://github.com/Anubhavanandrai/Leetcode-/tree/master/0871-keys-and-rooms) |
+| [1171-shortest-path-in-binary-matrix](https://github.com/Anubhavanandrai/Leetcode-/tree/master/1171-shortest-path-in-binary-matrix) |
 | [2121-find-if-path-exists-in-graph](https://github.com/Anubhavanandrai/Leetcode-/tree/master/2121-find-if-path-exists-in-graph) |
 ## Greedy
 |  |
