@@ -9,6 +9,7 @@
 | [0078-subsets](https://github.com/Anubhavanandrai/Leetcode-/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/Anubhavanandrai/Leetcode-/tree/master/0090-subsets-ii) |
 | [0189-rotate-array](https://github.com/Anubhavanandrai/Leetcode-/tree/master/0189-rotate-array) |
+| [0200-number-of-islands](https://github.com/Anubhavanandrai/Leetcode-/tree/master/0200-number-of-islands) |
 | [0682-baseball-game](https://github.com/Anubhavanandrai/Leetcode-/tree/master/0682-baseball-game) |
 | [0733-flood-fill](https://github.com/Anubhavanandrai/Leetcode-/tree/master/0733-flood-fill) |
 | [0881-loud-and-rich](https://github.com/Anubhavanandrai/Leetcode-/tree/master/0881-loud-and-rich) |
@@ -22,6 +23,7 @@
 ## Matrix
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/Anubhavanandrai/Leetcode-/tree/master/0200-number-of-islands) |
 | [0733-flood-fill](https://github.com/Anubhavanandrai/Leetcode-/tree/master/0733-flood-fill) |
 | [1791-richest-customer-wealth](https://github.com/Anubhavanandrai/Leetcode-/tree/master/1791-richest-customer-wealth) |
 ## Math
@@ -80,6 +82,7 @@
 | [0104-maximum-depth-of-binary-tree](https://github.com/Anubhavanandrai/Leetcode-/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Anubhavanandrai/Leetcode-/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Anubhavanandrai/Leetcode-/tree/master/0145-binary-tree-postorder-traversal) |
+| [0200-number-of-islands](https://github.com/Anubhavanandrai/Leetcode-/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/Anubhavanandrai/Leetcode-/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/Anubhavanandrai/Leetcode-/tree/master/0210-course-schedule-ii) |
 | [0226-invert-binary-tree](https://github.com/Anubhavanandrai/Leetcode-/tree/master/0226-invert-binary-tree) |
@@ -105,6 +108,7 @@
 | ------- |
 | [0100-same-tree](https://github.com/Anubhavanandrai/Leetcode-/tree/master/0100-same-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Anubhavanandrai/Leetcode-/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0200-number-of-islands](https://github.com/Anubhavanandrai/Leetcode-/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/Anubhavanandrai/Leetcode-/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/Anubhavanandrai/Leetcode-/tree/master/0210-course-schedule-ii) |
 | [0226-invert-binary-tree](https://github.com/Anubhavanandrai/Leetcode-/tree/master/0226-invert-binary-tree) |
@@ -148,6 +152,7 @@
 ## Union-Find
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/Anubhavanandrai/Leetcode-/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/Anubhavanandrai/Leetcode-/tree/master/0547-number-of-provinces) |
 | [2121-find-if-path-exists-in-graph](https://github.com/Anubhavanandrai/Leetcode-/tree/master/2121-find-if-path-exists-in-graph) |
 ## Graph Theory
