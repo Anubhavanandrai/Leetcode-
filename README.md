@@ -18,6 +18,7 @@
 | [1293-three-consecutive-odds](https://github.com/Anubhavanandrai/Leetcode-/tree/master/1293-three-consecutive-odds) |
 | [1791-richest-customer-wealth](https://github.com/Anubhavanandrai/Leetcode-/tree/master/1791-richest-customer-wealth) |
 | [2137-final-value-of-variable-after-performing-operations](https://github.com/Anubhavanandrai/Leetcode-/tree/master/2137-final-value-of-variable-after-performing-operations) |
+| [2163-kth-distinct-string-in-an-array](https://github.com/Anubhavanandrai/Leetcode-/tree/master/2163-kth-distinct-string-in-an-array) |
 | [2844-sum-of-squares-of-special-elements](https://github.com/Anubhavanandrai/Leetcode-/tree/master/2844-sum-of-squares-of-special-elements) |
 | [3321-type-of-triangle](https://github.com/Anubhavanandrai/Leetcode-/tree/master/3321-type-of-triangle) |
 | [3515-find-if-digit-game-can-be-won](https://github.com/Anubhavanandrai/Leetcode-/tree/master/3515-find-if-digit-game-can-be-won) |
@@ -136,6 +137,7 @@
 | [0257-binary-tree-paths](https://github.com/Anubhavanandrai/Leetcode-/tree/master/0257-binary-tree-paths) |
 | [1960-check-if-the-sentence-is-pangram](https://github.com/Anubhavanandrai/Leetcode-/tree/master/1960-check-if-the-sentence-is-pangram) |
 | [2137-final-value-of-variable-after-performing-operations](https://github.com/Anubhavanandrai/Leetcode-/tree/master/2137-final-value-of-variable-after-performing-operations) |
+| [2163-kth-distinct-string-in-an-array](https://github.com/Anubhavanandrai/Leetcode-/tree/master/2163-kth-distinct-string-in-an-array) |
 | [3379-score-of-a-string](https://github.com/Anubhavanandrai/Leetcode-/tree/master/3379-score-of-a-string) |
 ## Backtracking
 |  |
@@ -183,6 +185,7 @@
 |  |
 | ------- |
 | [1960-check-if-the-sentence-is-pangram](https://github.com/Anubhavanandrai/Leetcode-/tree/master/1960-check-if-the-sentence-is-pangram) |
+| [2163-kth-distinct-string-in-an-array](https://github.com/Anubhavanandrai/Leetcode-/tree/master/2163-kth-distinct-string-in-an-array) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -214,4 +217,8 @@
 | ------- |
 | [0207-course-schedule](https://github.com/Anubhavanandrai/Leetcode-/tree/master/0207-course-schedule) |
 | [0881-loud-and-rich](https://github.com/Anubhavanandrai/Leetcode-/tree/master/0881-loud-and-rich) |
+## Counting
+|  |
+| ------- |
+| [2163-kth-distinct-string-in-an-array](https://github.com/Anubhavanandrai/Leetcode-/tree/master/2163-kth-distinct-string-in-an-array) |
 <!---LeetCode Topics End-->
